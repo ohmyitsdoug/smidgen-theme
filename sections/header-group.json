@@ -100,7 +100,7 @@
         "announcement_PiEinW": {
           "type": "_announcement",
           "settings": {
-            "text": "Prepare for the holidays & get FREE shipping on orders $30+!",
+            "text": "Orders placed on or after December 18th might arrive after Christmas.",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
